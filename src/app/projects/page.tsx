@@ -51,15 +51,15 @@ function ProjectItem({ project }: { project: (typeof gtmProjects)[0] }) {
 }
 
 export const metadata: Metadata = {
-  title: 'Projects',
-  description: "Things I've built. So far.",
+  title: 'Earlier projects',
+  description: 'Earlier software projects and Clay learning workflows.',
 }
 
 export default function Projects() {
   return (
     <SimpleLayout
-      title="Projects"
-      intro="GTM workflows built in Clay, and tools written in code — two outputs, one obsession with making systems work."
+      title="Earlier projects"
+      intro="A selection of earlier software projects and Clay learning workflows. My current focus is networking, Linux, and my home lab."
     >
       <div className="space-y-12">
         <section>

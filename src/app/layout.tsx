@@ -14,10 +14,10 @@ const newsreader = Newsreader({
 export const metadata: Metadata = {
   title: {
     template: '%s - Richard Angapin',
-    default: 'Richard Angapin - GTM Engineer, founder, and amateur freediver',
+    default: 'Richard Angapin - Homelab, networking, and Linux',
   },
   description:
-    "I'm Richard, a GTM engineer and founder based in Gdynia, Poland. I build the outbound infrastructure that turns raw data into pipeline — enrichment workflows, sequencing systems, and the API integrations that help B2B teams reach the right people at the right time.",
+    "I'm Richard, based in Gdynia, Poland. I document my home lab, networking and Linux practice, and progress towards the CCNA, building on fifteen years in customer and technical support.",
   icons: {
     icon: [
       { url: '/favicon.ico', sizes: 'any' },

@@ -5,37 +5,26 @@ import { TextLink } from '@/components/TextLink'
 
 export const metadata: Metadata = {
   title:
-    'Richard Angapin - Builder of AI systems, founder, and amateur freediver',
+    'Richard Angapin - Homelab, networking, and Linux',
 }
 
 const projectGroups = [
   {
-    label: 'Apps & products',
+    label: 'Homelab',
     projects: [
-      { name: 'The Line', href: '/projects/the-line' },
+      { name: 'Networking, Linux, and self-hosting', href: '/homelab' },
     ],
   },
   {
-    label: 'Clay & GTM workflows',
+    label: 'Learning',
     projects: [
-      {
-        name: 'BODACC iGaming Signal Workflow',
-        href: '/projects/bodacc-igaming-signal-workflow',
-      },
-      {
-        name: 'E-commerce Lead Generation Pipeline',
-        href: '/projects/ecommerce-lead-generation-pipeline',
-      },
-      {
-        name: 'MPC Recruitment Outbound System',
-        href: '/projects/mpc-recruitment-outbound-system',
-      },
+      { name: 'CCNA study notes', href: 'https://github.com/rangapin/ccna-notes' },
     ],
   },
   {
-    label: 'Tools',
+    label: 'Earlier work',
     projects: [
-      { name: 'Security Lead Scorer', href: '/projects/security-lead-scorer' },
+      { name: 'Software and automation projects', href: '/projects' },
     ],
   },
 ]
@@ -48,21 +37,19 @@ export default function Home() {
       </h1>
       <div className="mt-6 space-y-6 text-base leading-7 text-zinc-800 dark:text-zinc-300">
         <p>
-          I&apos;m a builder of AI systems and automation infrastructure, based
-          in Gdynia, Poland. I design and ship products and internal tools that
-          turn messy inputs into reliable output — chaining APIs, AI models, and
-          data pipelines into systems that run on their own. My work spans AI
-          research tools, security tooling, and go-to-market automation.
+          I&apos;m Richard, based in Gdynia, Poland. I&apos;m building a home
+          lab to learn networking, Linux, and how to run my own services.
+          This is where I document what I try, what breaks, and what I learn
+          along the way.
         </p>
         <p>
-          Before this, I spent fifteen years in customer support across online
-          gaming and SaaS — high-pressure environments where you solve problems
-          fast or things break. I taught myself to build, then to take what
-          I&apos;d built to market. That&apos;s{' '}
-          <TextLink href="/about">the longer story</TextLink>. I&apos;m also an
-          amateur freediver.
+          I bring fifteen years of customer and technical support experience
+          across online gaming and SaaS. I&apos;m now building on that
+          background with hands-on infrastructure work, starting with the
+          CCNA. A little more <TextLink href="/about">about me</TextLink>.
+          Outside of tech, I freedive.
         </p>
-        <p>Some things I&apos;ve built:</p>
+        <p>What I&apos;m working on:</p>
         <div className="space-y-5">
           {projectGroups.map((group) => (
             <div key={group.label}>
